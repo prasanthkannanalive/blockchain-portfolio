@@ -1,0 +1,13 @@
+{
+  "name": "voting-dapp",
+  "version": "1.0.0",
+  "description": "Decentralized voting system dApp",
+  "private": true,
+  "workspaces": [
+    "contracts",
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm install --workspace=contracts && npm install --workspace=frontend"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "blockchain-portfolio",
+  "version": "1.0.0",
+  "description": "A collection of blockchain projects for portfolio demonstration",
+  "private": true,
+  "workspaces": [
+    "projects/*"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm install --workspace=voting-dapp && npm install --workspace=nft-marketplace && npm install --workspace=defi-protocol && npm install --workspace=blockchain-explorer"
+  },
+  "keywords": [
+    "blockchain",
+    "web3",
+    "solidity",
+    "ethereum",
+    "defi"
+  ],
+  "author": "",
+  "license": "MIT"
+}

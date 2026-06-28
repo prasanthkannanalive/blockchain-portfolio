@@ -121,16 +121,26 @@ A real-time blockchain explorer for Ethereum networks.
 git clone <your-repo-url>
 cd blockchain-portfolio
 
-# Install all dependencies
-npm install
-npm run install:all
+# Setup environment files
+./scripts/setup-env.sh
 
-# Follow the DEPLOYMENT_GUIDE.md for detailed setup
+# Edit the created .env files with your Infura Project ID and Private Key
+# Then deploy all contracts
+./scripts/deploy-all.sh
+
+# Update deployment addresses in deployment-addresses.txt
+# Then update frontends
+./scripts/update-frontends.sh
+
+# Start all frontends
+./scripts/start-all.sh
 ```
 
 For detailed deployment instructions, see [DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md)
 
 For a quick start guide, see [QUICK_START.md](./QUICK_START.md)
+
+For a complete setup checklist, see [SETUP_CHECKLIST.md](./SETUP_CHECKLIST.md)
 
 ---
 
@@ -139,15 +149,16 @@ For a quick start guide, see [QUICK_START.md](./QUICK_START.md)
 Each project includes comprehensive test suites:
 
 ```bash
-# Voting dApp tests
+# Run all tests at once
+./scripts/test-all.sh
+
+# Or test individually
 cd projects/voting-dapp/contracts
 npx hardhat test
 
-# NFT Marketplace tests
 cd projects/nft-marketplace/contracts
 npx hardhat test
 
-# DeFi Protocol tests
 cd projects/defi-protocol/contracts
 npx hardhat test
 ```
@@ -158,6 +169,8 @@ npx hardhat test
 
 - **[DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md)** - Comprehensive deployment instructions
 - **[QUICK_START.md](./QUICK_START.md)** - Quick setup guide
+- **[SETUP_CHECKLIST.md](./SETUP_CHECKLIST.md)** - Complete setup checklist
+- **[GITHUB_SETUP_GUIDE.md](./GITHUB_SETUP_GUIDE.md)** - GitHub repository setup
 - **[CONTRIBUTING.md](./CONTRIBUTING.md)** - Contribution guidelines
 - Individual project READMEs in each project folder
 
